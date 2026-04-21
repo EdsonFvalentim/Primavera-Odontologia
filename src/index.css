@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "swiper/css";
+@import "swiper/css/navigation";
+@import "swiper/css/pagination";
+@import "swiper/css/effect-fade";
+@import "swiper/css/autoplay";
+
+@theme {
+  --font-serif: Georgia, serif;
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  --color-sage: #B2AC88;
+  --color-sage-light: #C5BF9D;
+  --color-cream: #F5F5DC;
+  --color-sand: #E8E4C9;
+  --color-gold: #C5A059;
+  --color-gold-matte: #D4AF37;
+  
+  --color-brand-blue: #005691;
+  --color-brand-blue-light: #0073C2;
+  
+  --shadow-sleek: 0 10px 30px rgba(0, 86, 145, 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-[#3D3D3D] font-sans antialiased selection:bg-sage/20;
+  }
+  
+  h1, h2, h3, .font-serif {
+    @apply font-serif italic;
+  }
+}
